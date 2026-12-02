@@ -11,8 +11,6 @@
 
 Third-year computer science student at EPITECH Nancy, focused on low-level systems, compilers, and backend engineering. I build offline-first software for places the industry usually skips, and I specialize in LLVM infrastructure, runtime environments, and performance optimization.
 
-Looking for a part-time position: 2 days/week (Thu-Fri), Sep 13 2026 to Mar 1 2027.
-
 ### Interests
 Cybersecurity • Compilers • Runtime Systems • Distributed Systems • Rendering Pipelines
 
